@@ -368,8 +368,8 @@ I welcome opportunities to learn, contribute, and develop alongside others in th
 
 I'm always interested in connecting with cybersecurity professionals, fellow learners, and people working in cloud computing and information security.
 
-- **LinkedIn:** [Connect with me](www.linkedin.com/in/daberechukwu-ogbodo-8a1678418)
-- **GitHub:** [Explore my repositories](YOUR-GITHUB-URL)
+- **LinkedIn:** [Connect with me] www.linkedin.com/in/daberechukwu-ogbodo-8a1678418 
+- **GitHub:** [Explore my repositories](https://github.com/DABERE730)
 
 ---
 
@@ -384,5 +384,3 @@ I believe that becoming proficient in cybersecurity isn't about knowing everythi
 **Learning continuously. Building intentionally. Growing in cybersecurity.**
 
 Thanks for visiting my profile!
-
-
